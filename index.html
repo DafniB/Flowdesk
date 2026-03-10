@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlowDesk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+color:#1a1a1a;
+background:#ffffff;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+border-bottom:1px solid #eee;
+position:sticky;
+top:0;
+background:white;
+z-index:1000;
+}
+
+.logo{
+font-weight:600;
+font-size:20px;
+}
+
+.nav-links{
+display:flex;
+gap:28px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#555;
+font-size:15px;
+}
+
+.nav-links a:hover{
+color:#000;
+}
+
+.menu{
+display:none;
+font-size:24px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+padding:120px 8% 80px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.hero h1{
+font-size:44px;
+font-weight:600;
+margin-bottom:18px;
+}
+
+.hero p{
+color:#555;
+margin-bottom:25px;
+}
+
+.hero button{
+padding:12px 24px;
+background:#111;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+}
+
+.hero button:hover{
+background:#333;
+}
+
+.hero img{
+width:100%;
+border-radius:8px;
+}
+
+/* FEATURES */
+
+.features{
+padding:80px 8%;
+background:#fafafa;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+font-size:28px;
+font-weight:600;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:30px;
+}
+
+.feature{
+background:white;
+padding:28px;
+border:1px solid #eee;
+border-radius:8px;
+}
+
+.feature h3{
+margin-bottom:10px;
+font-size:18px;
+}
+
+.feature p{
+font-size:14px;
+color:#555;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+padding:80px 8%;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.testimonial{
+border:1px solid #eee;
+padding:25px;
+border-radius:8px;
+background:#fff;
+}
+
+.testimonial p{
+font-size:14px;
+color:#444;
+margin-bottom:10px;
+}
+
+.testimonial span{
+font-size:13px;
+color:#777;
+}
+
+/* CTA */
+
+.cta{
+padding:80px 8%;
+text-align:center;
+background:#111;
+color:white;
+}
+
+.cta h2{
+margin-bottom:15px;
+}
+
+.cta button{
+margin-top:20px;
+padding:12px 24px;
+border:none;
+border-radius:6px;
+background:white;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+padding:30px;
+text-align:center;
+border-top:1px solid #eee;
+font-size:14px;
+color:#777;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.nav-links{
+position:absolute;
+right:0;
+top:60px;
+background:white;
+flex-direction:column;
+padding:20px;
+border-left:1px solid #eee;
+display:none;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.menu{
+display:block;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">FlowDesk</div>
+
+<div class="menu" onclick="toggleMenu()">☰</div>
+
+<div class="nav-links" id="nav">
+<a href="#">Features</a>
+<a href="#">Customers</a>
+<a href="#">Pricing</a>
+<a href="#">Login</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Manage your work without the chaos</h1>
+
+<p>FlowDesk helps teams organize projects, track progress, and collaborate efficiently without unnecessary complexity.</p>
+
+<button>Start Free Trial</button>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+
+</section>
+
+<section class="features">
+
+<h2 class="section-title">Why teams choose FlowDesk</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+<h3>Simple workflow</h3>
+<p>Create projects, assign tasks and monitor progress with a clean and intuitive interface.</p>
+</div>
+
+<div class="feature">
+<h3>Team collaboration</h3>
+<p>Comment on tasks, share files and keep communication in one place.</p>
+</div>
+
+<div class="feature">
+<h3>Real-time updates</h3>
+<p>Stay informed with instant updates when tasks or deadlines change.</p>
+</div>
+
+<div class="feature">
+<h3>Secure storage</h3>
+<p>Your data is protected with modern security and encryption practices.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2 class="section-title">What customers say</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+<p>"FlowDesk helped our team stay organized without adding unnecessary complexity."</p>
+<span>— Product Manager</span>
+</div>
+
+<div class="testimonial">
+<p>"We replaced three tools with FlowDesk and our workflow became much simpler."</p>
+<span>— Startup Founder</span>
+</div>
+
+<div class="testimonial">
+<p>"Clean design, easy to learn, and perfect for remote teams."</p>
+<span>— Operations Lead</span>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Start organizing your work today</h2>
+
+<p>Join thousands of teams already using FlowDesk.</p>
+
+<button>Get Started</button>
+
+</section>
+
+<footer>
+
+© 2026 FlowDesk. All rights reserved.
+
+</footer>
+
+<script>
+
+function toggleMenu(){
+document.getElementById("nav").classList.toggle("active")
+}
+
+</script>
+
+</body>
+</html>
